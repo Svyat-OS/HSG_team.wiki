@@ -1,1 +1,1 @@
-![](Svyat-OS/HSG_team/blob/dev_slava/UseCase2.0.jpg)
+![](https://github.com/Svyat-OS/HSG_team/blob/dev_slava/UseCase2.0.jpg)
