@@ -1,5 +1,5 @@
 Use-case представляет из себя описание, которое показывает взаимодействие пользователей между собой. Например - пользователя и системы.
-![](https://github.com/Svyat-OS/HSG_team/blob/dev_slava/UseCase2.0.jpg)
+![](https://github.com/Svyat-OS/HSG_team/blob/dev_slava/UseCase3.0.png)
 
 1) Название сценария
 2) Цель сценария (что должно выполняться)
